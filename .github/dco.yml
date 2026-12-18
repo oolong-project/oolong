@@ -1,0 +1,8 @@
+# Configuration of the DCO GitHub App (https://github.com/dcoapp/app).
+# Every commit in a pull request needs a Signed-off-by line matching its author (see CONTRIBUTING.md).
+# A missing sign-off can be added later with a remediation commit instead of rewriting history:
+#   individual: the author signs off their own earlier commit;
+#   thirdParty: someone signs off on the author's behalf, for example a company for its agents or employees.
+allowRemediationCommits:
+  individual: true
+  thirdParty: true
